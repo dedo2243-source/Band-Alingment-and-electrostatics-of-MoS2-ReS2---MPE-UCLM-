@@ -1,0 +1,32 @@
+{
+  "convencion": "DeltaEc=Ec_ReS2-Ec_MoS2; DeltaEv=Ev_ReS2-Ev_MoS2; energias eV",
+  "Bellus": {
+    "referencia": "Bellus et al., Type-I van der Waals heterostructure formed by MoS2 and ReS2 monolayers, Nanoscale Horizons 2, 31-36 (2017)",
+    "doi": "10.1039/C6NH00144K",
+    "origen": "Vault original",
+    "localizacion": "Pagina 4 del PDF suministrado (pagina impresa 33), figura 2a; incluye portada",
+    "sistema": "Monocapas; posiciones calculadas respecto al vacio",
+    "Ec_MoS2": -4.25,
+    "Ev_MoS2": -5.91,
+    "Ec_ReS2": -4.46,
+    "Ev_ReS2": -5.78,
+    "incertidumbre": "No se asigna incertidumbre estadistica a estos cuatro numeros en la figura; no inventarla"
+  },
+  "Wadhwa": {
+    "referencia": "Wadhwa et al., Investigation of charge transport and band alignment of MoS2-ReS2 heterointerface for high performance and self-driven broadband photodetection, Applied Surface Science 569, 150949 (2021)",
+    "doi": "10.1016/j.apsusc.2021.150949",
+    "origen": "Vault original",
+    "localizacion": "Pagina 5 del PDF: figura 4, ecuaciones 1-2 y texto; figura 5 en pagina 6; morfologia figuras 1-2 en pagina 3",
+    "sistema": "MoS2 vertical y nanohojas ReS2 depositadas; NO equivalente a dos monocapas ideales",
+    "VBO_Mo_menos_Re": 0.12,
+    "mas_menos_publicado": 0.10,
+    "CBO_Mo_menos_Re_publicado": 0.30,
+    "Eg_MoS2": 1.73,
+    "Eg_ReS2": 1.55,
+    "chi_MoS2": 4.71,
+    "chi_ReS2": 4.99,
+    "Phi_MoS2": 5.00,
+    "Phi_ReS2": 5.29,
+    "advertencia": "No se identifica en el pasaje la distribucion ni factor de cobertura del +/-0.10. CBO es derivado de VBO y gaps opticos Tauc. Gaps se mantienen fijos por falta de incertidumbres justificadas. Afinidades y funciones de trabajo transcritas del texto principal; no se inspecciono el suplemento S4."
+  }
+}
