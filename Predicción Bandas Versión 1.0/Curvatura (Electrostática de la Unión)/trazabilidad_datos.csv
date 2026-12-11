@@ -1,0 +1,12 @@
+﻿id,fuente,material,grupo,capas,Ec_eV,Ev_eV,chi_eV,Eg_eV,Phi_eV,estado,nota,pagina_figura,enlace
+bellus_mo,Bellus,MoS2,GGA,1,-4.25,-5.91,4.25,1.66,,publicado,,PDF 4; impresa 33; figura 2a,https://doi.org/10.1039/C6NH00144K
+bellus_re,Bellus,ReS2,GGA,1,-4.46,-5.78,4.46,1.32,,publicado,,PDF 4; impresa 33; figura 2a,https://doi.org/10.1039/C6NH00144K
+oz_pbe_mo,Ozcelik,MoS2,GGA,1,-4.25,-5.84,4.25,1.59,,publicado,,"arXiv v2, p. 8, tabla I; p. 2, método y referencia al vacío",https://arxiv.org/abs/1603.02619
+oz_pbe_re,Ozcelik,ReS2,GGA,1,-4.4,-5.73,4.4,1.33,,publicado,,"arXiv v2, p. 8, tabla I; p. 2, método y referencia al vacío",https://arxiv.org/abs/1603.02619
+oz_hse_mo,Ozcelik,MoS2,HSE06,1,-4.18,-6.33,4.18,2.15,,publicado,,"arXiv v2, p. 8, tabla I; p. 2, método y referencia al vacío",https://arxiv.org/abs/1603.02619
+oz_hse_re,Ozcelik,ReS2,HSE06,1,-4.28,-6.24,4.28,1.96,,publicado,,"arXiv v2, p. 8, tabla I; p. 2, método y referencia al vacío",https://arxiv.org/abs/1603.02619
+kang_pbe_mo,Kang,MoS2,GGA,1,-4.28,-5.87,4.28,1.59,,EC reconstruido,EC=-5.87+1.59; precisión limitada por el redondeo de los datos publicados.,"PDF 2, tabla I (Eg); PDF 4, columna izquierda (EV); EC=EV+Eg",https://doi.org/10.1063/1.4774090
+kang_hse_mo,Kang,MoS2,HSE06,1,-4.25,-6.27,4.25,2.02,,EC reconstruido,EC=-6.27+2.02; precisión limitada por el redondeo de los datos publicados.,"PDF 2, tabla I (Eg); PDF 4, columna izquierda (EV); EC=EV+Eg",https://doi.org/10.1063/1.4774090
+wadhwa_mo,Wadhwa,MoS2,experimental,no monocapa definida,-4.71,-6.44,4.71,1.73,5.0,EV reconstruido,"EC=-chi; EV=-chi-Eg con Eg=1.73. También EV=-Phi-(EF-EV), con EF-EV=1.44.","PDF 5, texto tras ecuación (2), Fig. 4 y último párrafo izquierdo; Fig. 5a en p. 6",https://doi.org/10.1016/j.apsusc.2021.150949
+wadhwa_re,Wadhwa,ReS2,experimental,no monocapa definida,-4.99,-6.54,4.99,1.55,5.29,EV reconstruido,"EC=-chi; EV=-chi-Eg con Eg=1.55. También EV=-Phi-(EF-EV), con EF-EV=1.25.","PDF 5, texto tras ecuación (2), Fig. 4 y último párrafo izquierdo; Fig. 5a en p. 6",https://doi.org/10.1016/j.apsusc.2021.150949
+varghese_re_condicional,Varghese,ReS2,solo_exploratorio,FL,-4.5,-6.0,4.5,1.5,,aproximación óptica condicional,"EV=-4.5-1.50 es CONSTRUCCIÓN del modelo, NO un VBM absoluto medido/publicado. Mezcla chi adoptado y pico PL de FL; puede diferir del gap electrónico por excitones. Excluido del análisis principal.","PDF 13, párrafo Being in close proximity (chi); PDF 31 = suplemento p. 4, tabla T2",https://arxiv.org/abs/1910.12386
