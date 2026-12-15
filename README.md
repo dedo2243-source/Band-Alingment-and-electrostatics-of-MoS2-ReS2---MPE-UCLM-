@@ -1,1 +1,0 @@
-# Band-Alingment-and-electrostatics-of-MoS2-ReS2---MPE-UCLM-
