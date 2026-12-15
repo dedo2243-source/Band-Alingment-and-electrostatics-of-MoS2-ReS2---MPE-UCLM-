@@ -55,7 +55,7 @@ Estos porcentajes describen las entradas elegidas, no una probabilidad universal
 - En el mismo entorno se compararon las versiones originales (con los ficheros colocados juntos para reparar las rutas) y las nuevas: las seis figuras PNG de referencia ejecutadas son iguales píxel a píxel (N1 Bellus, las cuatro de Monte Carlo y los cuatro paneles de curvatura en una figura). Los cinco CSV comparados son iguales byte a byte. Los cinco archivos KPFM son idénticos a los del ZIP original.
 - La carpeta KPFM contiene datos y explicación, pero no el script que generó el perfil comparativo del póster ni la selección exacta de mesetas, por lo que `reproducir.py` no reproduce ese bloque. No se ha inventado un ajuste, un caso ciego ni una incertidumbre experimental.
 
-Se utilizó ChatGPT como apoyo para reorganizar y refactorizar el repositorio, reconstruir figuras ausentes y revisar documentación. La comprobación realizada fue la comparación con las salidas originales y pruebas numéricas de los modelos; el grupo debe revisar las decisiones y dominar el código antes de entregar.
+Se utilizó ChatGPT como apoyo para reorganizar y refactorizar el repositorio, reconstruir figuras ausentes y revisar documentación. La comprobación realizada fue la comparación con las salidas originales y pruebas numéricas de los modelos.
 
 ## Bibliografía de referencia
 
