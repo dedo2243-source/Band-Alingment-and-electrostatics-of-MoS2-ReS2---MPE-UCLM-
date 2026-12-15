@@ -1,0 +1,250 @@
+{
+  "n": 100000,
+  "seed": 2026,
+  "grupos": {
+    "monocapas_GGA": [
+      "GGA"
+    ],
+    "monocapas_HSE06": [
+      "HSE06"
+    ]
+  },
+  "numpy": "2.3.5",
+  "datos": {
+    "unidades": "eV",
+    "referencia": "Evac=0; DeltaEc=Ec_Re-Ec_Mo; DeltaEv=Ev_Re-Ev_Mo",
+    "fuentes": {
+      "Bellus": {
+        "titulo": "Type-I van der Waals heterostructure formed by MoS2 and ReS2 monolayers",
+        "url": "https://doi.org/10.1039/C6NH00144K",
+        "origen": "Vault original",
+        "pagina": "PDF 4; impresa 33; figura 2a",
+        "metodo": "DFT-GGA; monocapas. No atribuir PBE sin comprobar el suplemento."
+      },
+      "Ozcelik": {
+        "titulo": "Band Alignment of 2D Semiconductors for Designing Heterostructures with Momentum Space Matching",
+        "url": "https://arxiv.org/abs/1603.02619",
+        "origen": "Extra aportado por separado",
+        "pagina": "arXiv v2, p. 8, tabla I; p. 2, método y referencia al vacío",
+        "metodo": "DFT-PBE y HSE06; monocapas; HSE entre paréntesis en tabla I."
+      },
+      "Kang": {
+        "titulo": "Band offsets and heterostructures of two-dimensional semiconductors",
+        "url": "https://doi.org/10.1063/1.4774090",
+        "origen": "Vault original",
+        "pagina": "PDF 2, tabla I (Eg); PDF 4, columna izquierda (EV); EC=EV+Eg",
+        "metodo": "DFT-PBE y HSE06; MoS2 monocapa; no incluye ReS2."
+      },
+      "Wadhwa": {
+        "titulo": "Investigation of charge transport and band alignment of MoS2-ReS2 heterointerface for high performance and self-driven broadband photodetection",
+        "url": "https://doi.org/10.1016/j.apsusc.2021.150949",
+        "origen": "Vault original",
+        "pagina": "PDF 5, texto tras ecuación (2), Fig. 4 y último párrafo izquierdo; Fig. 5a en p. 6",
+        "metodo": "Nanoestructuras MoS2/ReS2; fotoemisión y gaps ópticos. No son monocapas ideales."
+      },
+      "Varghese": {
+        "titulo": "Near-direct bandgap WSe2/ReS2 type-II pn heterojunction for enhanced ultrafast photodetection and high-performance photovoltaics",
+        "url": "https://arxiv.org/abs/1910.12386",
+        "origen": "Extra aportado por separado",
+        "pagina": "PDF 13, párrafo Being in close proximity (chi); PDF 31 = suplemento p. 4, tabla T2",
+        "metodo": "Heterounión WSe2/ReS2. Chi(ReS2)=4.5 eV adoptado de Jo et al., ref. 12 del texto principal; no medida nueva."
+      }
+    },
+    "registros": [
+      {
+        "id": "bellus_mo",
+        "fuente": "Bellus",
+        "material": "MoS2",
+        "grupo": "GGA",
+        "capas": "1",
+        "Ec_eV": -4.25,
+        "Ev_eV": -5.91,
+        "chi_eV": 4.25,
+        "Eg_eV": 1.66,
+        "Phi_eV": null,
+        "estado": "publicado",
+        "nota": ""
+      },
+      {
+        "id": "bellus_re",
+        "fuente": "Bellus",
+        "material": "ReS2",
+        "grupo": "GGA",
+        "capas": "1",
+        "Ec_eV": -4.46,
+        "Ev_eV": -5.78,
+        "chi_eV": 4.46,
+        "Eg_eV": 1.32,
+        "Phi_eV": null,
+        "estado": "publicado",
+        "nota": ""
+      },
+      {
+        "id": "oz_pbe_mo",
+        "fuente": "Ozcelik",
+        "material": "MoS2",
+        "grupo": "GGA",
+        "capas": "1",
+        "Ec_eV": -4.25,
+        "Ev_eV": -5.84,
+        "chi_eV": 4.25,
+        "Eg_eV": 1.59,
+        "Phi_eV": null,
+        "estado": "publicado",
+        "nota": ""
+      },
+      {
+        "id": "oz_pbe_re",
+        "fuente": "Ozcelik",
+        "material": "ReS2",
+        "grupo": "GGA",
+        "capas": "1",
+        "Ec_eV": -4.4,
+        "Ev_eV": -5.73,
+        "chi_eV": 4.4,
+        "Eg_eV": 1.33,
+        "Phi_eV": null,
+        "estado": "publicado",
+        "nota": ""
+      },
+      {
+        "id": "oz_hse_mo",
+        "fuente": "Ozcelik",
+        "material": "MoS2",
+        "grupo": "HSE06",
+        "capas": "1",
+        "Ec_eV": -4.18,
+        "Ev_eV": -6.33,
+        "chi_eV": 4.18,
+        "Eg_eV": 2.15,
+        "Phi_eV": null,
+        "estado": "publicado",
+        "nota": ""
+      },
+      {
+        "id": "oz_hse_re",
+        "fuente": "Ozcelik",
+        "material": "ReS2",
+        "grupo": "HSE06",
+        "capas": "1",
+        "Ec_eV": -4.28,
+        "Ev_eV": -6.24,
+        "chi_eV": 4.28,
+        "Eg_eV": 1.96,
+        "Phi_eV": null,
+        "estado": "publicado",
+        "nota": ""
+      },
+      {
+        "id": "kang_pbe_mo",
+        "fuente": "Kang",
+        "material": "MoS2",
+        "grupo": "GGA",
+        "capas": "1",
+        "Ec_eV": -4.28,
+        "Ev_eV": -5.87,
+        "chi_eV": 4.28,
+        "Eg_eV": 1.59,
+        "Phi_eV": null,
+        "estado": "EC reconstruido",
+        "nota": "EC=-5.87+1.59; precisión limitada por el redondeo de los datos publicados."
+      },
+      {
+        "id": "kang_hse_mo",
+        "fuente": "Kang",
+        "material": "MoS2",
+        "grupo": "HSE06",
+        "capas": "1",
+        "Ec_eV": -4.25,
+        "Ev_eV": -6.27,
+        "chi_eV": 4.25,
+        "Eg_eV": 2.02,
+        "Phi_eV": null,
+        "estado": "EC reconstruido",
+        "nota": "EC=-6.27+2.02; precisión limitada por el redondeo de los datos publicados."
+      },
+      {
+        "id": "wadhwa_mo",
+        "fuente": "Wadhwa",
+        "material": "MoS2",
+        "grupo": "experimental",
+        "capas": "no monocapa definida",
+        "Ec_eV": -4.71,
+        "Ev_eV": -6.44,
+        "chi_eV": 4.71,
+        "Eg_eV": 1.73,
+        "Phi_eV": 5.0,
+        "estado": "EV reconstruido",
+        "nota": "EC=-chi; EV=-chi-Eg con Eg=1.73. También EV=-Phi-(EF-EV), con EF-EV=1.44."
+      },
+      {
+        "id": "wadhwa_re",
+        "fuente": "Wadhwa",
+        "material": "ReS2",
+        "grupo": "experimental",
+        "capas": "no monocapa definida",
+        "Ec_eV": -4.99,
+        "Ev_eV": -6.54,
+        "chi_eV": 4.99,
+        "Eg_eV": 1.55,
+        "Phi_eV": 5.29,
+        "estado": "EV reconstruido",
+        "nota": "EC=-chi; EV=-chi-Eg con Eg=1.55. También EV=-Phi-(EF-EV), con EF-EV=1.25."
+      },
+      {
+        "id": "varghese_re_condicional",
+        "fuente": "Varghese",
+        "material": "ReS2",
+        "grupo": "solo_exploratorio",
+        "capas": "FL",
+        "Ec_eV": -4.5,
+        "Ev_eV": -6.0,
+        "chi_eV": 4.5,
+        "Eg_eV": 1.5,
+        "Phi_eV": null,
+        "estado": "aproximación óptica condicional",
+        "nota": "EV=-4.5-1.50 es CONSTRUCCIÓN del modelo, NO un VBM absoluto medido/publicado. Mezcla chi adoptado y pico PL de FL; puede diferir del gap electrónico por excitones. Excluido del análisis principal."
+      }
+    ],
+    "wadhwa_offsets": {
+      "VBO_Mo_menos_Re_eV": 0.12,
+      "mas_menos_eV": 0.1,
+      "CBO_Mo_menos_Re_eV": 0.3,
+      "Eg_Mo_eV": 1.73,
+      "Eg_Re_eV": 1.55,
+      "nota": "Pagina 5, ecuaciones 1-2. CBO=VBO+EgMo-EgRe; no muestrear ambos independientemente. Distribución y cobertura del ± no especificadas en el pasaje."
+    },
+    "varghese_solo_gap": {
+      "pagina": "PDF 31, suplemento p.4, tabla T2 (columna This Work)",
+      "capas": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Eg_fundamental_DFT_eV": [
+        1.471,
+        1.4,
+        1.37,
+        1.37
+      ],
+      "Eg_directo_1L_eV": 1.476,
+      "PL_2L_FL_eV": 1.5,
+      "nota": "Estos gaps NO fijan los bordes absolutos. No aplicar chi de FL a todas las capas sin hipótesis adicional."
+    },
+    "advertencias": [
+      "PBE y HSE06 son alternativas del mismo estudio, no observaciones independientes.",
+      "Ninguna Phi se supone a mitad del gap. Solo Wadhwa proporciona Phi para ambos materiales.",
+      "No se trasladan los offsets WSe2/ReS2 de Varghese a MoS2/ReS2.",
+      "No se rellenan datos ausentes con valores de otros artículos."
+    ]
+  },
+  "supuestos": [
+    "Igual peso por artículo y reparto entre sus métodos.",
+    "Mo y Re se sortean independientemente dentro de cada grupo.",
+    "GGA reúne Bellus GGA y PBE de Kang/Özçelik; no son cálculos idénticos.",
+    "Varghese solo en escenario exploratorio: EV óptico aproximado.",
+    "Uniforme y normal de Wadhwa son hipótesis, no distribuciones publicadas.",
+    "Los porcentajes no se mezclan en una probabilidad universal."
+  ]
+}
